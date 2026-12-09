@@ -1,0 +1,34 @@
+
+/* Kowalski Z6_html */
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: darkblue;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+}
+
+h2 {
+    color: green;
+}
+
+p {
+    font-size: 20px;
+}
+
+.kolor {
+    color: purple;
+    font-weight: bold;
+}
+
+div {
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+/* Kowalski Z6_html */
